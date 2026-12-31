@@ -1,4 +1,4 @@
-This repository, part of a semester project, was used to convert speech to sign language in real time*
+This repository is a project that was used to convert speech to sign language in real time*
 Steps Include:
 -> Convert the Audio to text, in a multi threaded fashion
 -> Process these chunks of text to ASL Sign Language
